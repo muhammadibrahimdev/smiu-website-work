@@ -40,14 +40,64 @@ img { max-width: 100%; }
 .footer-smiu a { color: #cfd4e0; text-decoration: none; transition: var(--smiu-transition); }
 .footer-smiu a:hover { color: var(--smiu-accent); }
 
-/* ---------- HOME PAGE (Saad) ---------- */
-/* Saad: add hero, stats, feature styles here */
+/* === SOCIETIES + REGISTER === */
+.society-alert {
+  border-left: 4px solid var(--smiu-accent, #d97706);
+  border-radius: 0.5rem;
+}
 
-/* ---------- EVENTS + EVENT DETAILS (Ibrahim) ---------- */
-/* Ibrahim: add event card, filter bar, banner styles here */
+.society-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  overflow: hidden;
+}
 
-/* ---------- SOCIETIES + REGISTER (Bashir) ---------- */
-/* Bashir: add society card and registration form styles here */
+.society-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12);
+}
 
-/* ---------- CONTACT + TEAM (Anas) ---------- */
-/* Anas: add contact and team card styles here */
+.society-img {
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.society-card:hover .society-img {
+  transform: scale(1.04);
+}
+
+.society-category-badge {
+  background-color: var(--smiu-primary, #0f2c59);
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.society-members-badge {
+  background-color: rgba(15, 44, 89, 0.08);
+  color: var(--smiu-primary, #0f2c59);
+  font-weight: 500;
+}
+
+.register-form-card {
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.08);
+}
+
+#joinSocietyForm .form-control:focus,
+#joinSocietyForm .form-select:focus,
+#eventRegistrationForm .form-control:focus,
+#eventRegistrationForm .form-select:focus {
+  border-color: var(--smiu-accent, #d97706);
+  box-shadow: 0 0 0 0.2rem rgba(217, 119, 6, 0.2);
+}
+
+@media (max-width: 575.98px) {
+  .society-img {
+    height: 155px;
+  }
+
+  .register-form-card {
+    padding: 1.25rem !important;
+  }
+}
