@@ -34,14 +34,149 @@
 
   <!-- ===== PAGE CONTENT: owner = Anas ===== -->
   <main id="main-content">
-    <section class="page-header">
-      <div class="container"><h1>Contact</h1></div>
-    </section>
-    <section class="section-padding">
-      <div class="container">
-        <!-- TODO (Anas): build the Contact page here -->
+    <header class="page-header text-center">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p class="lead mb-0">Questions about events or societies? Send us a message.</p>
+  </div>
+</header>
+
+<!-- Contact form + office info -->
+<section class="section-padding" id="contact-section">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Contact form -->
+      <div class="col-12 col-lg-7">
+        <article class="card-smiu contact-form-card p-4">
+          <h2 class="section-title h4">Send a Message</h2>
+
+          <!-- Success alert (hidden until form is valid) -->
+          <div id="contactSuccess" class="alert alert-success alert-dismissible d-none" role="alert">
+            <i class="bi bi-check-circle-fill me-2"></i>
+            Thank you! Your message has been sent (demo only).
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+          </div>
+
+          <form id="contactForm" novalidate>
+            <div class="mb-3">
+              <label for="contactName" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="contactName" placeholder="Your full name" required minlength="3">
+              <div class="invalid-feedback">Please enter your name (at least 3 characters).</div>
+            </div>
+            <div class="mb-3">
+              <label for="contactEmail" class="form-label">Email</label>
+              <input type="email" class="form-control" id="contactEmail" placeholder="you@example.com" required>
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+            <div class="mb-3">
+              <label for="contactSubject" class="form-label">Subject</label>
+              <input type="text" class="form-control" id="contactSubject" placeholder="What is this about?" required minlength="3">
+              <div class="invalid-feedback">Please enter a subject.</div>
+            </div>
+            <div class="mb-3">
+              <label for="contactMessage" class="form-label">Message</label>
+              <textarea class="form-control" id="contactMessage" rows="5" placeholder="Write your message here..." required minlength="10"></textarea>
+              <div class="invalid-feedback">Message must be at least 10 characters.</div>
+            </div>
+            <button type="submit" class="btn btn-smiu">
+              <i class="bi bi-send me-1"></i> Send Message
+            </button>
+          </form>
+        </article>
       </div>
-    </section>
+
+      <!-- Office info -->
+      <div class="col-12 col-lg-5">
+        <aside class="card-smiu contact-info-card p-4 h-100">
+          <h2 class="section-title h4">Office Information</h2>
+          <p class="text-muted small"><span class="badge bg-warning text-dark">Sample information</span></p>
+          <ul class="list-unstyled mb-0">
+            <li class="contact-info-item">
+              <i class="bi bi-geo-alt-fill contact-icon"></i>
+              <div><strong>Address</strong><br>Student Affairs Office, SMIU, Aiwan-e-Tijarat Road, Karachi</div>
+            </li>
+            <li class="contact-info-item">
+              <i class="bi bi-envelope-fill contact-icon"></i>
+              <div><strong>Email</strong><br>events@smiu.edu.pk</div>
+            </li>
+            <li class="contact-info-item">
+              <i class="bi bi-telephone-fill contact-icon"></i>
+              <div><strong>Phone</strong><br>+92 21 1234 5678</div>
+            </li>
+            <li class="contact-info-item">
+              <i class="bi bi-clock-fill contact-icon"></i>
+              <div><strong>Office Hours</strong><br>Mon - Fri: 9:00 AM - 4:00 PM</div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Map -->
+<section class="pb-5" id="map-section">
+  <div class="container">
+    <h2 class="section-title h4">Find Us</h2>
+    <div class="map-wrapper ratio ratio-16x9">
+      <iframe
+        title="Map showing SMIU Karachi"
+        src="https://www.google.com/maps?q=Sindh+Madressatul+Islam+University+Karachi&output=embed"
+        loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- Meet the Team -->
+<section class="section-padding bg-light" id="team-section">
+  <div class="container">
+    <h2 class="section-title text-center">Meet the Team</h2>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+
+      <div class="col">
+        <article class="card-smiu team-card text-center h-100 p-4">
+          <img src="https://i.pravatar.cc/300?img=12" class="team-photo mx-auto mb-3" alt="Portrait photo of Saad, Home page developer">
+          <h3 class="h5">Saad</h3>
+          <p class="mb-1 small"><strong>Roll No:</strong> [ROLL-NUMBER]</p>
+          <p class="mb-2 small"><i class="bi bi-github"></i> [github-username]</p>
+          <span class="badge bg-primary">Home page + shared design</span>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card-smiu team-card text-center h-100 p-4">
+          <img src="https://i.pravatar.cc/300?img=33" class="team-photo mx-auto mb-3" alt="Portrait photo of Ibrahim, Events page developer">
+          <h3 class="h5">Ibrahim</h3>
+          <p class="mb-1 small"><strong>Roll No:</strong> [ROLL-NUMBER]</p>
+          <p class="mb-2 small"><i class="bi bi-github"></i> [github-username]</p>
+          <span class="badge bg-primary">Events + Event Details</span>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card-smiu team-card text-center h-100 p-4">
+          <img src="https://i.pravatar.cc/300?img=15" class="team-photo mx-auto mb-3" alt="Portrait photo of Mubashir, Societies and Registration developer">
+          <h3 class="h5">Mubashir</h3>
+          <p class="mb-1 small"><strong>Roll No:</strong> [ROLL-NUMBER]</p>
+          <p class="mb-2 small"><i class="bi bi-github"></i> [github-username]</p>
+          <span class="badge bg-primary">Societies + Registration</span>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card-smiu team-card text-center h-100 p-4">
+          <img src="https://i.pravatar.cc/300?img=52" class="team-photo mx-auto mb-3" alt="Portrait photo of Mohammad Anas, Contact page and README developer">
+          <h3 class="h5">Muhammad Anus</h3>
+          <p class="mb-1 small"><strong>Roll No:</strong> BSE-24S-044</p>
+          <p class="mb-2 small"><i class="bi bi-github"></i> ansshykh</p>
+          <span class="badge bg-primary">Contact + README + QA</span>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
   </main>
 
   <!-- ===== FOOTER (shared - owned by Saad, identical on all pages. Do not edit) ===== -->
