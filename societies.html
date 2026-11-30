@@ -33,187 +33,303 @@
   <!-- ===== END NAVBAR ===== -->
 
   <!-- ===== PAGE CONTENT: owner = Bashir ===== -->
-  <main class="societies-page section-padding">
-  <div class="container">
-    <!-- Dismissible Membership Alert -->
-    <div id="membershipAlert" class="alert alert-info alert-dismissible fade show society-alert d-flex align-items-center" role="alert">
-      <i class="bi bi-megaphone-fill me-2 fs-5"></i>
-      <div>
-        <strong>Society Registrations Open!</strong> Join any student society at SMIU for the current semester. Click <strong>Join Society</strong> on any card below.
-      </div>
-      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+<main>
+  <!-- Page Header -->
+  <section class="page-header py-4">
+    <div class="container">
+      <h1 class="section-title mb-1">Student Societies &amp; Clubs</h1>
+      <p class="mb-0 text-muted">Join technical, cultural, sports, and leadership societies at SMIU.</p>
     </div>
+  </section>
 
-    <!-- Page Heading -->
-    <div class="text-center mb-5">
-      <h1 class="section-title mb-2">Student Societies &amp; Clubs</h1>
-      <p class="text-muted mb-0">Explore campus communities, build technical and leadership skills, and connect with peers.</p>
+  <section class="section-padding">
+    <div class="container">
+      <!-- Dismissible Registration Open Alert -->
+      <div class="alert alert-info alert-dismissible fade show society-alert d-flex align-items-center mb-4" role="alert">
+        <i class="bi bi-megaphone-fill fs-5 me-2 flex-shrink-0"></i>
+        <div>
+          <strong>Membership Open:</strong> Student society membership registrations are now open. Click <strong>Join Society</strong> on any card to apply.
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+      </div>
+
+      <!-- Societies Grid (8 Cards) -->
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+        <!-- 1. Computer Science Society -->
+        <div class="col">
+          <article class="card card-smiu society-card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=60"
+              class="card-img-top society-img"
+              alt="Students coding on laptops at Computer Science Society session"
+            />
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                <span class="badge society-category-badge">Technology</span>
+                <span class="badge society-members-badge">
+                  <i class="bi bi-people"></i> 185 members
+                </span>
+              </div>
+              <h2 class="h5 card-title">Computer Science Society</h2>
+              <p class="card-text small flex-grow-1">
+                Coding bootcamps, software engineering talks, problem solving, and peer code reviews.
+              </p>
+              <button
+                type="button"
+                class="btn btn-smiu w-100 mt-2 join-society-btn"
+                data-society="Computer Science Society"
+                data-bs-toggle="modal"
+                data-bs-target="#joinSocietyModal"
+              >
+                Join Society
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- 2. Google Developer Student Club -->
+        <div class="col">
+          <article class="card card-smiu society-card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=60"
+              class="card-img-top society-img"
+              alt="Developers collaborating at a Google Developer Student Club workshop"
+            />
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                <span class="badge society-category-badge">Technology</span>
+                <span class="badge society-members-badge">
+                  <i class="bi bi-people"></i> 160 members
+                </span>
+              </div>
+              <h2 class="h5 card-title">Google Developer Student Club</h2>
+              <p class="card-text small flex-grow-1">
+                Hands-on web, mobile, and cloud study jams, open-source sprints, and tech community events.
+              </p>
+              <button
+                type="button"
+                class="btn btn-smiu w-100 mt-2 join-society-btn"
+                data-society="Google Developer Student Club"
+                data-bs-toggle="modal"
+                data-bs-target="#joinSocietyModal"
+              >
+                Join Society
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- 3. Sports Society -->
+        <div class="col">
+          <article class="card card-smiu society-card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=60"
+              class="card-img-top society-img"
+              alt="Athletes preparing for a university sports tournament"
+            />
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                <span class="badge society-category-badge">Sports</span>
+                <span class="badge society-members-badge">
+                  <i class="bi bi-people"></i> 140 members
+                </span>
+              </div>
+              <h2 class="h5 card-title">Sports Society</h2>
+              <p class="card-text small flex-grow-1">
+                Organizes intra-university cricket, football, badminton, and athletics tournaments.
+              </p>
+              <button
+                type="button"
+                class="btn btn-smiu w-100 mt-2 join-society-btn"
+                data-society="Sports Society"
+                data-bs-toggle="modal"
+                data-bs-target="#joinSocietyModal"
+              >
+                Join Society
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- 4. Cultural Society -->
+        <div class="col">
+          <article class="card card-smiu society-card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=60"
+              class="card-img-top society-img"
+              alt="Stage lighting and audience during a cultural evening"
+            />
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                <span class="badge society-category-badge">Cultural</span>
+                <span class="badge society-members-badge">
+                  <i class="bi bi-people"></i> 130 members
+                </span>
+              </div>
+              <h2 class="h5 card-title">Cultural Society</h2>
+              <p class="card-text small flex-grow-1">
+                Celebrates regional heritage, arts, music, and drama through campus festivals and showcases.
+              </p>
+              <button
+                type="button"
+                class="btn btn-smiu w-100 mt-2 join-society-btn"
+                data-society="Cultural Society"
+                data-bs-toggle="modal"
+                data-bs-target="#joinSocietyModal"
+              >
+                Join Society
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- 5. Debating Society -->
+        <div class="col">
+          <article class="card card-smiu society-card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=60"
+              class="card-img-top society-img"
+              alt="Speaker presenting at a debating competition podium"
+            />
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                <span class="badge society-category-badge">Academic</span>
+                <span class="badge society-members-badge">
+                  <i class="bi bi-people"></i> 95 members
+                </span>
+              </div>
+              <h2 class="h5 card-title">Debating Society</h2>
+              <p class="card-text small flex-grow-1">
+                Builds public speaking, parliamentary debate skills, and argument prep for competitions.
+              </p>
+              <button
+                type="button"
+                class="btn btn-smiu w-100 mt-2 join-society-btn"
+                data-society="Debating Society"
+                data-bs-toggle="modal"
+                data-bs-target="#joinSocietyModal"
+              >
+                Join Society
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- 6. Photography Club -->
+        <div class="col">
+          <article class="card card-smiu society-card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=60"
+              class="card-img-top society-img"
+              alt="Camera lens used for portrait and campus event photography"
+            />
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                <span class="badge society-category-badge">Cultural</span>
+                <span class="badge society-members-badge">
+                  <i class="bi bi-people"></i> 110 members
+                </span>
+              </div>
+              <h2 class="h5 card-title">Photography Club</h2>
+              <p class="card-text small flex-grow-1">
+                Hosts photo walks, lighting and framing workshops, editing sessions, and event coverage.
+              </p>
+              <button
+                type="button"
+                class="btn btn-smiu w-100 mt-2 join-society-btn"
+                data-society="Photography Club"
+                data-bs-toggle="modal"
+                data-bs-target="#joinSocietyModal"
+              >
+                Join Society
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- 7. AI Society -->
+        <div class="col">
+          <article class="card card-smiu society-card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=60"
+              class="card-img-top society-img"
+              alt="Machine learning code and data science screen setup"
+            />
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                <span class="badge society-category-badge">Workshop</span>
+                <span class="badge society-members-badge">
+                  <i class="bi bi-people"></i> 145 members
+                </span>
+              </div>
+              <h2 class="h5 card-title">AI Society</h2>
+              <p class="card-text small flex-grow-1">
+                Explores machine learning fundamentals, data analysis, model building, and applied AI projects.
+              </p>
+              <button
+                type="button"
+                class="btn btn-smiu w-100 mt-2 join-society-btn"
+                data-society="AI Society"
+                data-bs-toggle="modal"
+                data-bs-target="#joinSocietyModal"
+              >
+                Join Society
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- 8. Entrepreneurship Society -->
+        <div class="col">
+          <article class="card card-smiu society-card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=60"
+              class="card-img-top society-img"
+              alt="Students discussing startup ideas around a table"
+            />
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                <span class="badge society-category-badge">Career</span>
+                <span class="badge society-members-badge">
+                  <i class="bi bi-people"></i> 105 members
+                </span>
+              </div>
+              <h2 class="h5 card-title">Entrepreneurship Society</h2>
+              <p class="card-text small flex-grow-1">
+                Supports student startups, pitch practice, freelancing and business skills, and founder meetups.
+              </p>
+              <button
+                type="button"
+                class="btn btn-smiu w-100 mt-2 join-society-btn"
+                data-society="Entrepreneurship Society"
+                data-bs-toggle="modal"
+                data-bs-target="#joinSocietyModal"
+              >
+                Join Society
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <!-- Societies Grid (8 Cards) -->
-    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
-      <!-- 1 -->
-      <div class="col">
-        <article class="card card-smiu society-card h-100">
-          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=60" class="card-img-top society-img" alt="Students coding on laptops in Computer Science Society">
-          <div class="card-body d-flex flex-column">
-            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
-              <span class="badge society-category-badge">Technology</span>
-              <span class="badge society-member-badge"><i class="bi bi-people me-1"></i>145 members</span>
-            </div>
-            <h2 class="h5 card-title">Computer Science Society</h2>
-            <p class="card-text small text-muted flex-grow-1">Coding bootcamps, algorithm practice, peer mentorship, and software engineering workshops.</p>
-            <button type="button" class="btn btn-smiu w-100 mt-3 join-society-btn" data-bs-toggle="modal" data-bs-target="#joinSocietyModal" data-society="Computer Science Society">
-              Join Society
-            </button>
-          </div>
-        </article>
-      </div>
-
-      <!-- 2 -->
-      <div class="col">
-        <article class="card card-smiu society-card h-100">
-          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=60" class="card-img-top society-img" alt="Developers collaborating at Google Developer Student Club session">
-          <div class="card-body d-flex flex-column">
-            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
-              <span class="badge society-category-badge">Technology</span>
-              <span class="badge society-member-badge"><i class="bi bi-people me-1"></i>130 members</span>
-            </div>
-            <h2 class="h5 card-title">Google Developer Student Club</h2>
-            <p class="card-text small text-muted flex-grow-1">Web, mobile, and cloud study jams, open-source sprints, and developer community talks.</p>
-            <button type="button" class="btn btn-smiu w-100 mt-3 join-society-btn" data-bs-toggle="modal" data-bs-target="#joinSocietyModal" data-society="Google Developer Student Club">
-              Join Society
-            </button>
-          </div>
-        </article>
-      </div>
-
-      <!-- 3 -->
-      <div class="col">
-        <article class="card card-smiu society-card h-100">
-          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=60" class="card-img-top society-img" alt="Basketball court and athletic training for Sports Society">
-          <div class="card-body d-flex flex-column">
-            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
-              <span class="badge society-category-badge">Sports</span>
-              <span class="badge society-member-badge"><i class="bi bi-people me-1"></i>160 members</span>
-            </div>
-            <h2 class="h5 card-title">Sports Society</h2>
-            <p class="card-text small text-muted flex-grow-1">Inter-department tournaments, fitness training, and annual sports gala coordination.</p>
-            <button type="button" class="btn btn-smiu w-100 mt-3 join-society-btn" data-bs-toggle="modal" data-bs-target="#joinSocietyModal" data-society="Sports Society">
-              Join Society
-            </button>
-          </div>
-        </article>
-      </div>
-
-      <!-- 4 -->
-      <div class="col">
-        <article class="card card-smiu society-card h-100">
-          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=60" class="card-img-top society-img" alt="Stage lighting and performance for Cultural Society">
-          <div class="card-body d-flex flex-column">
-            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
-              <span class="badge society-category-badge">Cultural</span>
-              <span class="badge society-member-badge"><i class="bi bi-people me-1"></i>115 members</span>
-            </div>
-            <h2 class="h5 card-title">Cultural Society</h2>
-            <p class="card-text small text-muted flex-grow-1">Music, drama, traditional showcases, and campus cultural night celebrations.</p>
-            <button type="button" class="btn btn-smiu w-100 mt-3 join-society-btn" data-bs-toggle="modal" data-bs-target="#joinSocietyModal" data-society="Cultural Society">
-              Join Society
-            </button>
-          </div>
-        </article>
-      </div>
-
-      <!-- 5 -->
-      <div class="col">
-        <article class="card card-smiu society-card h-100">
-          <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=60" class="card-img-top society-img" alt="Speaker presenting at Debating Society event">
-          <div class="card-body d-flex flex-column">
-            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
-              <span class="badge society-category-badge">Academic</span>
-              <span class="badge society-member-badge"><i class="bi bi-people me-1"></i>85 members</span>
-            </div>
-            <h2 class="h5 card-title">Debating Society</h2>
-            <p class="card-text small text-muted flex-grow-1">Parliamentary debates, public speaking drills, and inter-university competitions.</p>
-            <button type="button" class="btn btn-smiu w-100 mt-3 join-society-btn" data-bs-toggle="modal" data-bs-target="#joinSocietyModal" data-society="Debating Society">
-              Join Society
-            </button>
-          </div>
-        </article>
-      </div>
-
-      <!-- 6 -->
-      <div class="col">
-        <article class="card card-smiu society-card h-100">
-          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=60" class="card-img-top society-img" alt="DSLR camera lens used by Photography Club">
-          <div class="card-body d-flex flex-column">
-            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
-              <span class="badge society-category-badge">Cultural</span>
-              <span class="badge society-member-badge"><i class="bi bi-people me-1"></i>95 members</span>
-            </div>
-            <h2 class="h5 card-title">Photography Club</h2>
-            <p class="card-text small text-muted flex-grow-1">Photo walks, composition and editing sessions, and event coverage across campus.</p>
-            <button type="button" class="btn btn-smiu w-100 mt-3 join-society-btn" data-bs-toggle="modal" data-bs-target="#joinSocietyModal" data-society="Photography Club">
-              Join Society
-            </button>
-          </div>
-        </article>
-      </div>
-
-      <!-- 7 -->
-      <div class="col">
-        <article class="card card-smiu society-card h-100">
-          <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=800&q=60" class="card-img-top society-img" alt="Data science and AI code displayed on monitor">
-          <div class="card-body d-flex flex-column">
-            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
-              <span class="badge society-category-badge">Workshop</span>
-              <span class="badge society-member-badge"><i class="bi bi-people me-1"></i>110 members</span>
-            </div>
-            <h2 class="h5 card-title">AI Society</h2>
-            <p class="card-text small text-muted flex-grow-1">Machine learning labs, Python notebooks, model building demos, and research talks.</p>
-            <button type="button" class="btn btn-smiu w-100 mt-3 join-society-btn" data-bs-toggle="modal" data-bs-target="#joinSocietyModal" data-society="AI Society">
-              Join Society
-            </button>
-          </div>
-        </article>
-      </div>
-
-      <!-- 8 -->
-      <div class="col">
-        <article class="card card-smiu society-card h-100">
-          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=60" class="card-img-top society-img" alt="Team planning startup pitch in Entrepreneurship Society">
-          <div class="card-body d-flex flex-column">
-            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
-              <span class="badge society-category-badge">Career</span>
-              <span class="badge society-member-badge"><i class="bi bi-people me-1"></i>105 members</span>
-            </div>
-            <h2 class="h5 card-title">Entrepreneurship Society</h2>
-            <p class="card-text small text-muted flex-grow-1">Startup pitching, business model workshops, founder panels, and career networking.</p>
-            <button type="button" class="btn btn-smiu w-100 mt-3 join-society-btn" data-bs-toggle="modal" data-bs-target="#joinSocietyModal" data-society="Entrepreneurship Society">
-              Join Society
-            </button>
-          </div>
-        </article>
-      </div>
-    </div>
-  </div>
-
-  <!-- Single Shared Join Society Modal -->
+  <!-- Single Join Society Modal -->
   <div class="modal fade" id="joinSocietyModal" tabindex="-1" aria-labelledby="joinSocietyModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
       <div class="modal-content">
         <div class="modal-header">
-          <h2 class="modal-title h5" id="joinSocietyModalLabel">Join a Student Society</h2>
+          <h2 class="modal-title h5" id="joinSocietyModalLabel">Join SMIU Society</h2>
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
-        <div class="modal-body">
-          <div id="societyModalAlert" class="alert alert-success d-none" role="alert"></div>
+        <form id="joinSocietyForm" novalidate>
+          <div class="modal-body">
+            <div id="societyFormAlert" class="alert alert-success d-none" role="alert"></div>
 
-          <form id="societyJoinForm" novalidate>
             <div class="mb-3">
-              <label for="societySelect" class="form-label">Selected Society</label>
-              <select id="societySelect" name="society" class="form-select" required>
-                <option value="">Select a society</option>
+              <label for="societySelected" class="form-label">Selected Society</label>
+              <select class="form-select" id="societySelected" name="societySelected" required>
+                <option value="">Choose a society...</option>
                 <option value="Computer Science Society">Computer Science Society</option>
                 <option value="Google Developer Student Club">Google Developer Student Club</option>
                 <option value="Sports Society">Sports Society</option>
@@ -223,88 +339,288 @@
                 <option value="AI Society">AI Society</option>
                 <option value="Entrepreneurship Society">Entrepreneurship Society</option>
               </select>
-              <div class="invalid-feedback">Please choose a society.</div>
+              <div class="invalid-feedback">Please select a society.</div>
             </div>
 
             <div class="mb-3">
               <label for="societyStudentName" class="form-label">Student Name</label>
-              <input type="text" id="societyStudentName" name="studentName" class="form-control" placeholder="e.g. Muhammad Mubashir" required>
+              <input
+                type="text"
+                class="form-control"
+                id="societyStudentName"
+                name="societyStudentName"
+                placeholder="Enter your full name"
+                required
+              />
               <div class="invalid-feedback">Please enter your full name (at least 2 characters).</div>
             </div>
 
             <div class="mb-3">
-              <label for="societyStudentEmail" class="form-label">SMIU / Personal Email</label>
-              <input type="email" id="societyStudentEmail" name="studentEmail" class="form-control" placeholder="e.g. student@smiu.edu.pk" required>
+              <label for="societyStudentEmail" class="form-label">Email Address</label>
+              <input
+                type="email"
+                class="form-control"
+                id="societyStudentEmail"
+                name="societyStudentEmail"
+                placeholder="name@smiu.edu.pk"
+                required
+              />
               <div class="invalid-feedback">Please enter a valid email address.</div>
             </div>
 
-            <div class="mb-3">
-              <label for="societyRollNumber" class="form-label">Roll Number</label>
-              <input type="text" id="societyRollNumber" name="rollNumber" class="form-control" placeholder="e.g. BSE-24S-027" required>
-              <div class="invalid-feedback">Enter a valid roll number (e.g. BSE-24S-027).</div>
+            <div class="mb-2">
+              <label for="societyRollNumber" class="form-label">University Roll Number</label>
+              <input
+                type="text"
+                class="form-control"
+                id="societyRollNumber"
+                name="societyRollNumber"
+                placeholder="e.g. BSE-24S-027"
+                required
+              />
+              <div class="invalid-feedback">Please enter a valid roll number (e.g. BSE-24S-027).</div>
             </div>
-
-            <div class="d-flex justify-content-end gap-2 mt-4">
-              <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
-              <button type="submit" class="btn btn-accent">Submit Request</button>
-            </div>
-          </form>
-        </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="submit" class="btn btn-accent">Submit Application</button>
+          </div>
+        </form>
       </div>
     </div>
   </div>
 </main>
-```[cite: 2]
+```[cite: 2, 4]
 
 ---
 
-### 2. `register.html` (`<main>` Section)
-Apni `register.html` file mein existing `<header>`/navbar aur `<footer>` ko waise hi rakho (`js/events-data.js` aur `js/forms.js` script tags page mein include hone chahiye), aur `<main>` ke andar yeh code paste karo[cite: 2]:
+### 2. `register.html` (sirf `<main>...</main>` replace karo)
 
 ```html
-<main class="register-page section-padding">
-  <div class="container">
-    <div class="text-center mb-5">
-      <h1 class="section-title mb-2">Event Registration</h1>
-      <p class="text-muted mb-0">Register for upcoming SMIU events, workshops, competitions, and summits.</p>
+<main>
+  <!-- Page Header -->
+  <section class="page-header py-4">
+    <div class="container">
+      <h1 class="section-title mb-1">Event Registration</h1>
+      <p class="mb-0 text-muted">Register for upcoming SMIU events, workshops, competitions, and seminars.</p>
     </div>
+  </section>
 
-    <div class="row justify-content-center">
-      <div class="col-12 col-lg-10">
-        <div class="register-form-card">
-          <div id="eventRegAlert" class="alert alert-success d-none mb-4" role="alert"></div>
+  <section class="section-padding">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-10">
+          <div class="card card-smiu register-form-card p-4 p-md-5">
+            <div id="eventRegAlert" class="alert alert-success d-none mb-4" role="alert"></div>
 
-          <form id="eventRegistrationForm" novalidate>
-            <div class="row g-3">
-              <!-- Full Name -->
-              <div class="col-12 col-md-6">
-                <label for="regFullName" class="form-label">Full Name</label>
-                <input type="text" id="regFullName" name="fullName" class="form-control" placeholder="Enter your full name" required>
-                <div class="invalid-feedback">Please enter your full name.</div>
+            <form id="eventRegistrationForm" novalidate>
+              <div class="row g-3">
+                <!-- Full Name -->
+                <div class="col-12 col-md-6">
+                  <label for="regFullName" class="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="regFullName"
+                    name="regFullName"
+                    placeholder="Enter your full name"
+                    required
+                  />
+                  <div class="invalid-feedback">Please enter your full name (at least 2 characters).</div>
+                </div>
+
+                <!-- University Roll Number -->
+                <div class="col-12 col-md-6">
+                  <label for="regRollNumber" class="form-label">University Roll Number</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="regRollNumber"
+                    name="regRollNumber"
+                    placeholder="e.g. BSE-24S-027"
+                    required
+                  />
+                  <div class="invalid-feedback">Please enter a valid roll number (e.g. BSE-24S-027).</div>
+                </div>
+
+                <!-- Email -->
+                <div class="col-12 col-md-6">
+                  <label for="regEmail" class="form-label">Email Address</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="regEmail"
+                    name="regEmail"
+                    placeholder="student@smiu.edu.pk"
+                    required
+                  />
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+
+                <!-- Phone Number -->
+                <div class="col-12 col-md-6">
+                  <label for="regPhone" class="form-label">Phone Number</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="regPhone"
+                    name="regPhone"
+                    placeholder="03XX-XXXXXXX or 10-15 digits"
+                    required
+                  />
+                  <div class="invalid-feedback">Please enter a valid phone number (10 to 15 digits).</div>
+                </div>
+
+                <!-- Department -->
+                <div class="col-12 col-md-6">
+                  <label for="regDepartment" class="form-label">Department</label>
+                  <select class="form-select" id="regDepartment" name="regDepartment" required>
+                    <option value="">Select your department...</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Software Engineering">Software Engineering</option>
+                    <option value="Business Administration">Business Administration</option>
+                    <option value="Electrical Engineering">Electrical Engineering</option>
+                    <option value="Media Sciences">Media Sciences</option>
+                    <option value="Artificial Intelligence & Data Science">Artificial Intelligence &amp; Data Science</option>
+                  </select>
+                  <div class="invalid-feedback">Please choose your department.</div>
+                </div>
+
+                <!-- Event Selection (Populated from window.SMIU_EVENTS) -->
+                <div class="col-12 col-md-6">
+                  <label for="regEvent" class="form-label">Select Event</label>
+                  <select class="form-select" id="regEvent" name="regEvent" required>
+                    <option value="">Choose an SMIU event...</option>
+                  </select>
+                  <div class="invalid-feedback">Please select an event to register for.</div>
+                </div>
+
+                <!-- Academic Year (Radio Buttons) -->
+                <div class="col-12 col-md-6">
+                  <fieldset>
+                    <legend class="col-form-label pt-0 fw-semibold">Academic Year</legend>
+                    <div class="d-flex flex-wrap gap-3 pt-1">
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="academicYear" id="year1" value="1st" required />
+                        <label class="form-check-label" for="year1">1st</label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="academicYear" id="year2" value="2nd" required />
+                        <label class="form-check-label" for="year2">2nd</label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="academicYear" id="year3" value="3rd" required />
+                        <label class="form-check-label" for="year3">3rd</label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="radio" name="academicYear" id="year4" value="4th" required />
+                        <label class="form-check-label" for="year4">4th</label>
+                      </div>
+                    </div>
+                    <div id="academicYearFeedback" class="invalid-feedback d-block d-none">
+                      Please select your academic year.
+                    </div>
+                  </fieldset>
+                </div>
+
+                <!-- Areas of Interest (Checkboxes) -->
+                <div class="col-12 col-md-6">
+                  <fieldset>
+                    <legend class="col-form-label pt-0 fw-semibold">Areas of Interest</legend>
+                    <div class="d-flex flex-wrap gap-3 pt-1">
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="interests" id="intTech" value="Technology" />
+                        <label class="form-check-label" for="intTech">Technology</label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="interests" id="intSports" value="Sports" />
+                        <label class="form-check-label" for="intSports">Sports</label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="interests" id="intCulture" value="Arts & Culture" />
+                        <label class="form-check-label" for="intCulture">Arts &amp; Culture</label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="interests" id="intCareer" value="Career" />
+                        <label class="form-check-label" for="intCareer">Career</label>
+                      </div>
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="interests" id="intLeadership" value="Leadership" />
+                        <label class="form-check-label" for="intLeadership">Leadership</label>
+                      </div>
+                    </div>
+                  </fieldset>
+                </div>
+
+                <!-- Additional Message -->
+                <div class="col-12">
+                  <label for="regMessage" class="form-label">Additional Message</label>
+                  <textarea
+                    class="form-control"
+                    id="regMessage"
+                    name="regMessage"
+                    rows="3"
+                    placeholder="Any questions, team details, or notes (optional)"
+                  ></textarea>
+                </div>
+
+                <!-- Terms and Conditions -->
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="regTerms" name="regTerms" required />
+                    <label class="form-check-label" for="regTerms">
+                      I agree to the SMIU event participation rules and terms and conditions.
+                    </label>
+                    <div class="invalid-feedback">You must accept the terms and conditions before submitting.</div>
+                  </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="col-12 pt-2">
+                  <button type="submit" class="btn btn-smiu px-4 py-2">Complete Registration</button>
+                </div>
               </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 
-              <!-- University Roll Number -->
-              <div class="col-12 col-md-6">
-                <label for="regRollNumber" class="form-label">University Roll Number</label>
-                <input type="text" id="regRollNumber" name="rollNumber" class="form-control" placeholder="e.g. BSE-24S-027" required>
-                <div class="invalid-feedback">Please enter a valid roll number (e.g. BSE-24S-027).</div>
-              </div>
+  <!-- ===== FOOTER (shared - owned by Saad, identical on all pages. Do not edit) ===== -->
+  <footer class="footer-smiu">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5 class="text-white">SMIU Events Portal</h5>
+          <p>Discover events, join societies and stay connected with campus life at Sindh Madressatul Islam University.</p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="text-white">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="societies.html">Societies</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5 class="text-white">Contact</h5>
+          <p class="mb-1"><i class="bi bi-geo-alt me-2"></i>Aiwan-e-Tijarat Road, Karachi, Pakistan</p>
+          <p class="mb-1"><i class="bi bi-envelope me-2"></i>studentaffairs@smiu.edu.pk (sample)</p>
+          <p class="mb-1"><i class="bi bi-telephone me-2"></i>+92 21 0000 0000 (sample)</p>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="text-center mb-0">&copy; <span id="currentYear">2026</span> SMIU Events Portal. All rights reserved.</p>
+    </div>
+  </footer>
+  <!-- ===== END FOOTER ===== -->
 
-              <!-- Email -->
-              <div class="col-12 col-md-6">
-                <label for="regEmail" class="form-label">Email Address</label>
-                <input type="email" id="regEmail" name="email" class="form-control" placeholder="name@example.com" required>
-                <div class="invalid-feedback">Please enter a valid email address.</div>
-              </div>
-
-              <!-- Phone Number -->
-              <div class="col-12 col-md-6">
-                <label for="regPhone" class="form-label">Phone Number</label>
-                <input type="tel" id="regPhone" name="phone" class="form-control" placeholder="03XXXXXXXXX" required>
-                <div class="invalid-feedback">Please enter a valid phone number (10 to 15 digits).</div>
-              </div>
-
-              <!-- Department -->
-              <div class="col-12 col-md-6">
-                <label for="regDepartment" class="form-label">Department</label>
-                <select id
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
