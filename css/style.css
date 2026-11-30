@@ -1,0 +1,53 @@
+/* ============ SMIU Events Portal - shared stylesheet ============
+   RULE: only add CSS inside YOUR OWN section at the bottom. Do not edit
+   another member's section. Shared sections (variables/base/navbar/footer)
+   are owned by Saad - ask him before changing them. */
+
+:root {
+  --smiu-primary: #0b3d91;
+  --smiu-primary-dark: #082a66;
+  --smiu-accent: #f5a623;
+  --smiu-light: #f4f7fc;
+  --smiu-dark: #1b1f2a;
+  --smiu-radius: 12px;
+  --smiu-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  --smiu-shadow-lg: 0 10px 28px rgba(0, 0, 0, 0.2);
+  --smiu-transition: all 0.3s ease;
+  --smiu-font-heading: 'Poppins', sans-serif;
+  --smiu-font-body: 'Inter', sans-serif;
+}
+
+/* ---------- BASE (Saad) ---------- */
+body { font-family: var(--smiu-font-body); color: var(--smiu-dark); background: var(--smiu-light); }
+h1, h2, h3, h4, h5, h6 { font-family: var(--smiu-font-heading); font-weight: 600; }
+img { max-width: 100%; }
+.section-padding { padding: 4rem 0; }
+.section-title { color: var(--smiu-primary); margin-bottom: 2rem; text-align: center; }
+.btn-smiu { background: var(--smiu-primary); color: #fff; border: none; transition: var(--smiu-transition); }
+.btn-smiu:hover { background: var(--smiu-primary-dark); color: #fff; transform: translateY(-2px); box-shadow: var(--smiu-shadow); }
+.btn-accent { background: var(--smiu-accent); color: #000; border: none; transition: var(--smiu-transition); }
+.btn-accent:hover { filter: brightness(0.92); transform: translateY(-2px); }
+.card-smiu { border: none; border-radius: var(--smiu-radius); box-shadow: var(--smiu-shadow); transition: var(--smiu-transition); overflow: hidden; }
+.card-smiu:hover { transform: translateY(-6px); box-shadow: var(--smiu-shadow-lg); }
+.card-smiu .card-img-top { height: 200px; object-fit: cover; }
+.page-header { background: linear-gradient(135deg, var(--smiu-primary), var(--smiu-primary-dark)); color: #fff; padding: 3rem 0; text-align: center; }
+
+/* ---------- NAVBAR + FOOTER (Saad) ---------- */
+.navbar-smiu { background: var(--smiu-primary); box-shadow: var(--smiu-shadow); }
+.navbar-smiu .nav-link { color: rgba(255,255,255,.85); transition: var(--smiu-transition); }
+.navbar-smiu .nav-link:hover, .navbar-smiu .nav-link.active { color: var(--smiu-accent); }
+.footer-smiu { background: var(--smiu-dark); color: #cfd4e0; padding: 3rem 0 1rem; }
+.footer-smiu a { color: #cfd4e0; text-decoration: none; transition: var(--smiu-transition); }
+.footer-smiu a:hover { color: var(--smiu-accent); }
+
+/* ---------- HOME PAGE (Saad) ---------- */
+/* Saad: add hero, stats, feature styles here */
+
+/* ---------- EVENTS + EVENT DETAILS (Ibrahim) ---------- */
+/* Ibrahim: add event card, filter bar, banner styles here */
+
+/* ---------- SOCIETIES + REGISTER (Bashir) ---------- */
+/* Bashir: add society card and registration form styles here */
+
+/* ---------- CONTACT + TEAM (Anas) ---------- */
+/* Anas: add contact and team card styles here */
