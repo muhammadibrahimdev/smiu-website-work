@@ -34,14 +34,151 @@
 
   <!-- ===== PAGE CONTENT: owner = Ibrahim ===== -->
   <main id="main-content">
-    <section class="page-header">
-      <div class="container"><h1>Event Details</h1></div>
-    </section>
-    <section class="section-padding">
-      <div class="container">
-        <!-- TODO (Ibrahim): build the Event Details page here -->
+    <!-- Large banner (filled by js/events.js) -->
+    <section class="event-banner" id="eventBanner" aria-label="Event banner">
+      <img src="" alt="" id="bannerImage" class="event-banner-img">
+      <div class="event-banner-overlay">
+        <div class="container">
+          <a href="events.html" class="btn btn-sm btn-light mb-3"><i class="bi bi-arrow-left me-1"></i>Back to Events</a>
+          <span class="badge mb-2" id="bannerCategory">Category</span>
+          <h1 class="display-5 text-white" id="eventTitle">Event title</h1>
+        </div>
       </div>
     </section>
+
+    <section class="section-padding">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Left: description + accordion -->
+          <div class="col-12 col-lg-8">
+            <article>
+              <h2 class="h3 text-primary-smiu">About this event</h2>
+              <p id="eventDescription" class="mb-4"></p>
+            </article>
+
+            <div class="accordion" id="eventAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSchedule" aria-expanded="true" aria-controls="collapseSchedule">
+                    <i class="bi bi-clock-history me-2"></i>Event Schedule
+                  </button>
+                </h2>
+                <div id="collapseSchedule" class="accordion-collapse collapse show" data-bs-parent="#eventAccordion">
+                  <div class="accordion-body">
+                    <ul class="list-unstyled mb-0">
+                      <li class="mb-2"><strong>Start:</strong> Registration and welcome desk opens</li>
+                      <li class="mb-2"><strong>+30 min:</strong> Opening ceremony and introduction</li>
+                      <li class="mb-2"><strong>+1 hr:</strong> Main sessions / competitions begin</li>
+                      <li class="mb-2"><strong>Midday:</strong> Refreshment and prayer break</li>
+                      <li class="mb-2"><strong>Afternoon:</strong> Final rounds / workshops continue</li>
+                      <li><strong>End:</strong> Prize distribution and closing remarks</li>
+                    </ul>
+                    <p class="small text-muted mt-3 mb-0">Exact timing: <span id="scheduleTime"></span></p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSpeakers" aria-expanded="false" aria-controls="collapseSpeakers">
+                    <i class="bi bi-mic me-2"></i>Speakers
+                  </button>
+                </h2>
+                <div id="collapseSpeakers" class="accordion-collapse collapse" data-bs-parent="#eventAccordion">
+                  <div class="accordion-body">
+                    <ul class="mb-0">
+                      <li><strong>Dr. Ayesha Khan</strong> - Faculty advisor, SMIU</li>
+                      <li><strong>Mr. Hamza Siddiqui</strong> - Industry guest, Karachi</li>
+                      <li><strong>Ms. Sana Memon</strong> - Alumni speaker</li>
+                    </ul>
+                    <p class="small text-muted mt-3 mb-0">Sample speaker list for the project.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseRules" aria-expanded="false" aria-controls="collapseRules">
+                    <i class="bi bi-list-check me-2"></i>Participation Rules
+                  </button>
+                </h2>
+                <div id="collapseRules" class="accordion-collapse collapse" data-bs-parent="#eventAccordion">
+                  <div class="accordion-body">
+                    <ol class="mb-0">
+                      <li>Only SMIU students with a valid university ID can participate.</li>
+                      <li>Register before the event date; walk-ins depend on seat availability.</li>
+                      <li>Arrive at least 20 minutes before the start time.</li>
+                      <li>Follow the instructions of the organizers and respect university rules.</li>
+                      <li>The registration fee (if any) is non-refundable.</li>
+                    </ol>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: details card -->
+          <aside class="col-12 col-lg-4">
+            <div class="card card-smiu event-info-card">
+              <div class="card-body">
+                <h2 class="h5 mb-3">Event Details</h2>
+                <ul class="list-unstyled event-info-list mb-4">
+                  <li><i class="bi bi-calendar-event"></i><div><span>Date</span><strong id="eventDate"></strong></div></li>
+                  <li><i class="bi bi-clock"></i><div><span>Time</span><strong id="eventTime"></strong></div></li>
+                  <li><i class="bi bi-geo-alt"></i><div><span>Venue</span><strong id="eventVenue"></strong></div></li>
+                  <li><i class="bi bi-people"></i><div><span>Organizer</span><strong id="eventOrganizer"></strong></div></li>
+                  <li><i class="bi bi-cash-coin"></i><div><span>Registration Fee</span><strong id="eventFee"></strong></div></li>
+                </ul>
+                <button type="button" class="btn btn-accent w-100 btn-lg" data-bs-toggle="modal" data-bs-target="#registerModal">
+                  <i class="bi bi-pencil-square me-1"></i>Register Now
+                </button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registration modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5" id="registerModalLabel">Register for <span id="modalEventName">this event</span></h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="alert alert-success d-none" id="registerSuccess" role="alert">
+              <i class="bi bi-check-circle-fill me-1"></i>Registration successful! We have saved your seat.
+            </div>
+            <div class="alert alert-danger d-none" id="registerError" role="alert">
+              <i class="bi bi-exclamation-triangle-fill me-1"></i>Please fix the highlighted fields and try again.
+            </div>
+            <form id="eventRegisterForm" novalidate>
+              <div class="mb-3">
+                <label for="regName" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="regName" placeholder="Your full name" required minlength="3">
+                <div class="invalid-feedback">Please enter your full name (at least 3 characters).</div>
+              </div>
+              <div class="mb-3">
+                <label for="regRoll" class="form-label">Roll Number</label>
+                <input type="text" class="form-control" id="regRoll" placeholder="e.g. BSCS-2024-001" required pattern="[A-Za-z0-9\-]{5,20}">
+                <div class="invalid-feedback">Enter a valid roll number (5-20 letters, numbers or dashes).</div>
+              </div>
+              <div class="mb-3">
+                <label for="regEmail" class="form-label">Email</label>
+                <input type="email" class="form-control" id="regEmail" placeholder="name@example.com" required>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              <div class="mb-3">
+                <label for="regPhone" class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" id="regPhone" placeholder="03001234567" required pattern="[0-9+\-\s]{10,15}">
+                <div class="invalid-feedback">Enter a valid phone number (10-15 digits).</div>
+              </div>
+              <button type="submit" class="btn btn-smiu w-100">Confirm Registration</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
   </main>
 
   <!-- ===== FOOTER (shared - owned by Saad, identical on all pages. Do not edit) ===== -->
